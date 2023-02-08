@@ -8,6 +8,6 @@ APB - where we studied the protocol and were able to create Testcase and Scorebo
 also as a major project in my Engineering, I did a project on   
 AMBA AXI4- where we verified the read and write transaction using System Verilog.  
   
-//Also I have a basic knowledge of Python.
+//Also I have a basic knowledge of Python. i also know about basic Computer Architecture.
 And I have few hobbies like writing poetry, listening to Podcasts, Travelling and I even play guitar.  
 THANK YOU
